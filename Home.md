@@ -13,3 +13,4 @@ Current strategy to publish a new version:
 - change version number in bin/needlestack.r to be written in the VCF in branch dev for the next version
 - change version number in needlestack.nf help and log messages in branch dev for the next version
 - change version number in nextflow.config for the default docker container in branch dev (put `dev`)
+- make a pull request to the new beta branch with these first changes
