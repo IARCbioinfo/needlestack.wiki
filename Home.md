@@ -9,4 +9,7 @@ Current strategy to publish a new version:
 - create a new tag build in dockerhub corresponding to the new version tag
 - create beta branch for next version
 - create dev branch from beta
-- change version number in deploy.sh for the next beta accordingly
+- change version number in deploy.sh in branch dev for the next version (without the `b`)
+- change version number in bin/needlestack.r to be written in the VCF in branch dev for the next version
+- change version number in needlestack.nf help and log messages in branch dev for the next version
+- change version number in nextflow.config for the default docker container in branch dev (put `dev`)
