@@ -4,6 +4,7 @@ Current strategy to publish a new version:
 - change version number in bin/needlestack.r to be written in the VCF (remove beta)
 - change version number in needlestack.nf help and log messages (remove beta)
 - change version number in nextflow.config for the default docker container
+- change version number in Singularity for the source docker container
 - make a pull request from beta version to master and delete beta branch (unprotect it first)
 - create a new release along with tag name corresponding to the new version
 - create a new tag build in dockerhub corresponding to the new version tag
