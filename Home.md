@@ -3,6 +3,7 @@ Current strategy to publish a new version:
 - make a pull request from dev version to beta if needed and delete dev branch
 - change version number in bin/needlestack.r to be written in the VCF (remove beta)
 - change version number in needlestack.nf help and log messages (remove beta)
+- change version number in bin/needlestack.sh help and log messages (remove beta)
 - change version number in nextflow.config for the default docker container
 - change version number in Singularity for the source docker container
 - make a pull request from beta version to master and delete beta branch (unprotect it first)
